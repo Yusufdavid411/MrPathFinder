@@ -58,6 +58,18 @@ export const focusAreas = [
 
 export const projects = [
   {
+    slug: "spiritlifeekklesianetwork",
+    name: "Spirit Life Ekklesia Network",
+    category: "Ministry Platform",
+    status: "Active / In Development",
+    tag: "Active",
+    summary:
+      "A digital platform direction for Spirit Life Ekklesia Network, supporting ministry communication, visibility and online engagement.",
+    details:
+      "Planned around a clear public presence for the ministry, with room for programs, messages, updates, contact pathways and future digital tools.",
+    technologies: ["Web Platform", "Responsive UI", "Content", "Community"]
+  },
+  {
     slug: "unique-college",
     name: "Unique College",
     category: "Featured Build",
@@ -94,76 +106,16 @@ export const projects = [
     technologies: ["Flutter", "React", "Logistics", "Transport", "Service Requests"]
   },
   {
-    slug: "efata-website",
-    name: "EFATA Website",
+    slug: "efata-projects",
+    name: "EFATA Projects",
     category: "Featured Build",
     status: "Built / Active",
     tag: "Built",
     summary:
-      "A public React/Vite website that helps customers understand EFATA Logistics services and make logistics requests.",
+      "The public-facing EFATA project work, including web pages and service flows for EFATA Logistics.",
     details:
-      "Built to make a logistics service easier to understand, trust and contact from the web.",
+      "Built to make EFATA Logistics easier to understand, trust and contact from the web, while keeping the broader logistics product ecosystem visible.",
     technologies: ["React", "Vite", "Responsive UI", "Service Pages"]
-  },
-  {
-    slug: "whatsapp-bible",
-    name: "WhatsApp Bible",
-    category: "Experiment",
-    status: "Functional Project / Experimental Deployment",
-    tag: "Experiment",
-    summary:
-      "A WhatsApp-based Bible assistant with verse lookup, group interaction, reminders, user profiles and admin capabilities.",
-    details:
-      "An applied messaging experiment using WhatsApp Web integration, scheduled reminders, SQLite storage and user statistics.",
-    technologies: ["Node.js", "Express", "WhatsApp Web", "SQLite", "Reminders"]
-  },
-  {
-    slug: "social-media-manager",
-    name: "Social Media Manager",
-    category: "In Development",
-    status: "In Development",
-    tag: "In Development",
-    summary:
-      "A social publishing and scheduling platform designed around workspaces, scheduling, publishing, billing and AI-assisted features.",
-    details:
-      "Currently planned around Flutter, NestJS, PostgreSQL, Prisma, Redis, BullMQ and cloud storage for reliable content operations.",
-    technologies: ["Flutter", "NestJS", "PostgreSQL", "Prisma", "Redis", "BullMQ"]
-  },
-  {
-    slug: "pathfinder-ai-trader",
-    name: "Pathfinder AI Trader",
-    category: "Research",
-    status: "Research / Experimental Development",
-    tag: "Research",
-    summary:
-      "A safety-first AI-assisted trading research and market-analysis project.",
-    details:
-      "Current work includes a read-only IQ Option traderoom market-data reader and research into intelligent trading analysis.",
-    technologies: ["AI Research", "Market Data", "Read-only Tools", "Analysis"]
-  },
-  {
-    slug: "the-winning-team",
-    name: "The Winning Team",
-    category: "Featured Build",
-    status: "Built",
-    tag: "Built",
-    summary:
-      "A mobile-first personalized flyer generator that lets users upload, position, zoom and download campaign or event flyers.",
-    details:
-      "Processing happens locally in the browser, keeping the experience fast and simple for end users.",
-    technologies: ["Browser Canvas", "Mobile UI", "Image Upload", "Local Processing"]
-  },
-  {
-    slug: "techiespathfinder",
-    name: "TechiesPathFinder",
-    category: "Learning Journey",
-    status: "Earlier Initiative",
-    tag: "Journey",
-    summary:
-      "An earlier technology initiative focused on helping students understand technology and prepare for opportunities.",
-    details:
-      "It remains part of the path that shaped MrPathFinder, but it does not define the full brand today.",
-    technologies: ["Technology Education", "Students", "Opportunity"]
   }
 ];
 

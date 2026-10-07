@@ -38,53 +38,53 @@ export function ContactForm() {
   }
 
   return (
-    <form onSubmit={onSubmit} className="grid gap-4 rounded-lg border border-white/10 bg-white/[0.035] p-5 sm:p-6">
+    <form onSubmit={onSubmit} className="grid gap-4 rounded-lg border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
       <div className="grid gap-4 sm:grid-cols-2">
-        <label className="grid gap-2 text-sm font-semibold text-white">
+        <label className="grid gap-2 text-sm font-semibold text-ink">
           Name
           <input
             required
             name="name"
             autoComplete="name"
-            className="h-12 rounded-md border border-white/10 bg-black/25 px-4 text-base text-white outline-none transition placeholder:text-mist/35 focus:border-aqua"
+            className="h-12 rounded-md border border-slate-200 bg-white px-4 text-base text-ink outline-none transition placeholder:text-mist/45 focus:border-aqua"
             placeholder="Your name"
           />
         </label>
-        <label className="grid gap-2 text-sm font-semibold text-white">
+        <label className="grid gap-2 text-sm font-semibold text-ink">
           Email
           <input
             required
             name="email"
             type="email"
             autoComplete="email"
-            className="h-12 rounded-md border border-white/10 bg-black/25 px-4 text-base text-white outline-none transition placeholder:text-mist/35 focus:border-aqua"
+            className="h-12 rounded-md border border-slate-200 bg-white px-4 text-base text-ink outline-none transition placeholder:text-mist/45 focus:border-aqua"
             placeholder="you@example.com"
           />
         </label>
       </div>
-      <label className="grid gap-2 text-sm font-semibold text-white">
+      <label className="grid gap-2 text-sm font-semibold text-ink">
         Subject
         <input
           required
           name="subject"
-          className="h-12 rounded-md border border-white/10 bg-black/25 px-4 text-base text-white outline-none transition placeholder:text-mist/35 focus:border-aqua"
+          className="h-12 rounded-md border border-slate-200 bg-white px-4 text-base text-ink outline-none transition placeholder:text-mist/45 focus:border-aqua"
           placeholder="Project, speaking invitation, collaboration..."
         />
       </label>
-      <label className="grid gap-2 text-sm font-semibold text-white">
+      <label className="grid gap-2 text-sm font-semibold text-ink">
         Message
         <textarea
           required
           name="message"
           rows={5}
-          className="resize-none rounded-md border border-white/10 bg-black/25 px-4 py-3 text-base text-white outline-none transition placeholder:text-mist/35 focus:border-aqua"
+          className="resize-none rounded-md border border-slate-200 bg-white px-4 py-3 text-base text-ink outline-none transition placeholder:text-mist/45 focus:border-aqua"
           placeholder="Tell me what you are thinking about."
         />
       </label>
       <button
         type="submit"
         disabled={state === "sending"}
-        className="inline-flex h-12 items-center justify-center gap-2 rounded-md bg-white px-5 text-sm font-bold text-ink transition hover:bg-aqua disabled:cursor-not-allowed disabled:opacity-70 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-aqua"
+        className="inline-flex h-12 items-center justify-center gap-2 rounded-md bg-ink px-5 text-sm font-bold text-white transition hover:bg-aqua hover:text-ink disabled:cursor-not-allowed disabled:opacity-70 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-aqua"
       >
         <Send className="h-4 w-4" aria-hidden="true" />
         {state === "sending" ? "Sending..." : "Send Message"}

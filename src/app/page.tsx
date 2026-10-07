@@ -25,7 +25,7 @@ import {
 import { SocialIcon } from "@/lib/icons";
 
 const featuredProjects = projects.filter((project) =>
-  ["unique-college", "efata", "the-winning-team"].includes(project.slug)
+  ["spiritlifeekklesianetwork", "unique-college", "efata"].includes(project.slug)
 );
 
 const otherProjects = projects.filter((project) => !featuredProjects.includes(project));
@@ -42,15 +42,15 @@ export default function Home() {
           fill
           preload
           sizes="100vw"
-          className="absolute inset-0 -z-20 h-full w-full object-cover object-[50%_42%] opacity-30"
+          className="absolute inset-0 -z-20 h-full w-full object-cover object-[50%_42%] opacity-[0.12]"
         />
-        <div className="absolute inset-0 -z-10 bg-[linear-gradient(90deg,rgba(5,7,13,0.98)_0%,rgba(5,7,13,0.88)_48%,rgba(5,7,13,0.58)_100%)]" aria-hidden="true" />
-        <div className="absolute inset-0 -z-10 bg-[radial-gradient(circle_at_18%_20%,rgba(45,212,191,0.26),transparent_24rem),radial-gradient(circle_at_84%_12%,rgba(139,92,246,0.22),transparent_26rem)]" aria-hidden="true" />
+        <div className="absolute inset-0 -z-10 bg-[linear-gradient(90deg,rgba(255,255,255,0.98)_0%,rgba(255,255,255,0.94)_52%,rgba(255,255,255,0.84)_100%)]" aria-hidden="true" />
+        <div className="absolute inset-0 -z-10 bg-[radial-gradient(circle_at_18%_20%,rgba(45,212,191,0.12),transparent_24rem),radial-gradient(circle_at_84%_12%,rgba(56,189,248,0.12),transparent_26rem)]" aria-hidden="true" />
         <div className="absolute inset-x-0 top-20 h-px soft-line" aria-hidden="true" />
         <div className="section-shell grid items-center gap-12 lg:grid-cols-[1.04fr_0.96fr]">
           <div className="reveal">
             <p className="text-sm font-bold uppercase text-aqua">David Yusuf - MrPathFinder</p>
-            <h1 className="mt-6 max-w-4xl text-5xl font-black leading-[0.96] text-white sm:text-6xl lg:text-7xl xl:text-8xl">
+            <h1 className="mt-6 max-w-4xl text-5xl font-black leading-[0.96] text-ink sm:text-6xl lg:text-7xl xl:text-8xl">
               Building solutions. <span className="gradient-text">Exploring the future.</span> Helping people prepare for it.
             </h1>
             <p className="mt-7 max-w-2xl text-lg leading-8 text-mist/76 sm:text-xl">
@@ -60,14 +60,14 @@ export default function Home() {
             <div className="mt-9 flex flex-col gap-3 sm:flex-row">
               <Link
                 href="#projects"
-                className="inline-flex h-12 items-center justify-center gap-2 rounded-md bg-white px-6 py-4 text-sm font-bold text-ink transition hover:bg-aqua focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-aqua"
+                className="inline-flex h-12 items-center justify-center gap-2 rounded-md bg-ink px-6 py-4 text-sm font-bold text-white transition hover:bg-aqua hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-aqua"
               >
                 Explore My Work
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
               </Link>
               <Link
                 href="#about"
-                className="inline-flex h-12 items-center justify-center rounded-md border border-white/15 px-6 py-4 text-sm font-bold text-white transition hover:border-aqua/60 hover:bg-white/5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-aqua"
+                className="inline-flex h-12 items-center justify-center rounded-md border border-slate-300 px-6 py-4 text-sm font-bold text-ink transition hover:border-aqua/60 hover:bg-slate-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-aqua"
               >
                 Know My Story
               </Link>
@@ -75,7 +75,7 @@ export default function Home() {
 
             <div className="mt-10 grid grid-cols-2 gap-3 sm:flex sm:flex-wrap">
               {focusAreas.map((area) => (
-                <div key={area.label} className="flex items-center gap-2 rounded-md border border-white/10 bg-white/[0.035] px-3 py-3 text-sm text-mist/80">
+                <div key={area.label} className="flex items-center gap-2 rounded-md border border-slate-200 bg-white px-3 py-3 text-sm text-mist shadow-sm">
                   <area.icon className="h-4 w-4 text-aqua" aria-hidden="true" />
                   {area.label}
                 </div>
@@ -91,7 +91,7 @@ export default function Home() {
                     target="_blank"
                     rel="noreferrer"
                     aria-label={item.label}
-                    className="grid h-11 w-11 place-items-center rounded-md border border-white/10 text-mist transition hover:border-aqua/50 hover:text-white"
+                    className="grid h-11 w-11 place-items-center rounded-md border border-slate-200 text-mist transition hover:border-aqua/50 hover:text-ink"
                   >
                     <SocialIcon icon={item.icon} />
                   </a>
@@ -101,8 +101,6 @@ export default function Home() {
           </div>
 
           <div className="relative mx-auto w-full max-w-[33rem] reveal lg:max-w-none" style={{ animationDelay: "120ms" }}>
-            <div className="absolute -left-8 top-10 h-40 w-40 rounded-full bg-aqua/20 blur-3xl" aria-hidden="true" />
-            <div className="absolute -right-6 bottom-6 h-48 w-48 rounded-full bg-violet/25 blur-3xl" aria-hidden="true" />
             <div className="image-frame rounded-xl p-px">
               <div className="hero-mask overflow-hidden rounded-xl bg-graphite">
                 <Image
@@ -115,9 +113,9 @@ export default function Home() {
                 />
               </div>
             </div>
-            <div className="absolute -bottom-7 left-5 right-5 rounded-lg border border-white/12 bg-ink/88 p-5 shadow-2xl backdrop-blur-xl sm:left-10 sm:right-10">
+            <div className="absolute -bottom-7 left-5 right-5 rounded-lg border border-slate-200 bg-white/92 p-5 shadow-2xl backdrop-blur-xl sm:left-10 sm:right-10">
               <p className="text-xs font-bold uppercase text-aqua">I build. I explore. I guide.</p>
-              <p className="mt-2 text-sm leading-6 text-mist/70">
+              <p className="mt-2 text-sm leading-6 text-mist/80">
                 A personal brand at the intersection of software, AI, students and the future of work.
               </p>
             </div>
@@ -127,7 +125,7 @@ export default function Home() {
 
       <section className="py-20">
         <div className="section-shell">
-          <div className="grid gap-10 border-y border-white/10 py-14 lg:grid-cols-[0.85fr_1.15fr] lg:items-center">
+          <div className="grid gap-10 border-y border-slate-200 py-14 lg:grid-cols-[0.85fr_1.15fr] lg:items-center">
             <SectionHeading eyebrow="More than one path" title="Technology is the foundation, not the whole story." />
             <p className="text-xl leading-9 text-mist/78">
               MrPathFinder is about building useful software, studying where technology is taking the world, and helping students prepare before life forces them to. The goal is not to look finished. It is to keep learning in public, building seriously and guiding others with honesty.
@@ -145,11 +143,11 @@ export default function Home() {
           </SectionHeading>
           <div className="mt-12 grid gap-5 md:grid-cols-3">
             {pillars.map((pillar, index) => (
-              <article key={pillar.title} className="reveal rounded-lg border border-white/10 bg-white/[0.035] p-6" style={{ animationDelay: `${index * 90}ms` }}>
+              <article key={pillar.title} className="reveal rounded-lg border border-slate-200 bg-white p-6 shadow-sm" style={{ animationDelay: `${index * 90}ms` }}>
                 <div className="grid h-12 w-12 place-items-center rounded-md border border-aqua/25 bg-aqua/10 text-aqua">
                   <pillar.icon className="h-6 w-6" aria-hidden="true" />
                 </div>
-                <h3 className="mt-7 text-2xl font-black uppercase text-white">{pillar.title}</h3>
+                <h3 className="mt-7 text-2xl font-black uppercase text-ink">{pillar.title}</h3>
                 <p className="mt-4 text-sm leading-7 text-mist/68">{pillar.summary}</p>
               </article>
             ))}
@@ -186,10 +184,10 @@ export default function Home() {
             </div>
             <div className="mt-8 grid gap-3 sm:grid-cols-2">
               {drives.map((item) => (
-                <div key={item.title} className="rounded-md border border-white/10 bg-white/[0.03] p-4">
+                <div key={item.title} className="rounded-md border border-slate-200 bg-white p-4 shadow-sm">
                   <div className="flex items-center gap-3">
                     <item.icon className="h-5 w-5 text-aqua" aria-hidden="true" />
-                    <h3 className="font-bold text-white">{item.title}</h3>
+                    <h3 className="font-bold text-ink">{item.title}</h3>
                   </div>
                   <p className="mt-3 text-sm leading-6 text-mist/62">{item.text}</p>
                 </div>
@@ -239,7 +237,7 @@ export default function Home() {
             </p>
             <Link
               href="#contact"
-              className="mt-8 inline-flex items-center gap-2 rounded-md bg-white px-6 py-4 text-sm font-bold text-ink transition hover:bg-aqua focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-aqua"
+              className="mt-8 inline-flex items-center gap-2 rounded-md bg-ink px-6 py-4 text-sm font-bold text-white transition hover:bg-aqua hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-aqua"
             >
               Invite Me to Speak
               <MoveRight className="h-4 w-4" aria-hidden="true" />
@@ -247,7 +245,7 @@ export default function Home() {
           </div>
           <div className="grid gap-3">
             {speakingTopics.map((topic) => (
-              <div key={topic} className="flex items-start gap-3 rounded-md border border-white/10 bg-white/[0.035] p-4">
+              <div key={topic} className="flex items-start gap-3 rounded-md border border-slate-200 bg-white p-4 shadow-sm">
                 <CheckCircle2 className="mt-1 h-5 w-5 shrink-0 text-aqua" aria-hidden="true" />
                 <p className="text-sm leading-6 text-mist/72">{topic}</p>
               </div>
@@ -258,7 +256,7 @@ export default function Home() {
 
       <section id="insights" className="py-24">
         <div className="section-shell">
-          <div className="rounded-xl border border-white/10 bg-gradient-to-br from-white/[0.06] via-white/[0.03] to-aqua/[0.04] p-6 sm:p-10 lg:p-12">
+          <div className="rounded-xl border border-slate-200 bg-gradient-to-br from-white via-slate-50 to-aqua/10 p-6 shadow-sm sm:p-10 lg:p-12">
             <div className="grid gap-10 lg:grid-cols-[0.9fr_1.1fr] lg:items-center">
               <SectionHeading eyebrow="Insights" title="Ideas I am exploring.">
                 <p>
@@ -267,14 +265,14 @@ export default function Home() {
               </SectionHeading>
               <div className="grid gap-3 sm:grid-cols-2">
                 {insightThemes.map((theme) => (
-                  <div key={theme} className="flex items-center gap-3 rounded-md border border-white/10 bg-black/20 px-4 py-4">
+                  <div key={theme} className="flex items-center gap-3 rounded-md border border-slate-200 bg-white px-4 py-4">
                     <BookOpen className="h-5 w-5 text-aqua" aria-hidden="true" />
                     <span className="text-sm font-semibold text-mist/78">{theme}</span>
                   </div>
                 ))}
               </div>
             </div>
-            <Link href="/insights" className="mt-8 inline-flex items-center gap-2 text-sm font-bold text-white transition hover:text-aqua">
+            <Link href="/insights" className="mt-8 inline-flex items-center gap-2 text-sm font-bold text-ink transition hover:text-aqua">
               Open insights index
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </Link>
@@ -291,9 +289,9 @@ export default function Home() {
           </SectionHeading>
           <div className="mt-12 grid gap-4 md:grid-cols-7">
             {journey.map((step, index) => (
-              <div key={step} className="relative rounded-lg border border-white/10 bg-white/[0.035] p-4">
+              <div key={step} className="relative rounded-lg border border-slate-200 bg-white p-4 shadow-sm">
                 <span className="text-xs font-black text-aqua">{String(index + 1).padStart(2, "0")}</span>
-                <p className="mt-4 text-sm font-bold uppercase leading-6 text-white">{step}</p>
+                <p className="mt-4 text-sm font-bold uppercase leading-6 text-ink">{step}</p>
               </div>
             ))}
           </div>
@@ -305,11 +303,11 @@ export default function Home() {
           <SectionHeading eyebrow="Tools I build with" title="A practical stack for web, mobile, backend and experiments." />
           <div className="mt-10 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
             {toolGroups.map((group) => (
-              <div key={group.title} className="rounded-lg border border-white/10 bg-white/[0.035] p-5">
-                <h3 className="text-lg font-black text-white">{group.title}</h3>
+              <div key={group.title} className="rounded-lg border border-slate-200 bg-white p-5 shadow-sm">
+                <h3 className="text-lg font-black text-ink">{group.title}</h3>
                 <div className="mt-4 flex flex-wrap gap-2">
                   {group.tools.map((tool) => (
-                    <span key={tool} className="rounded-md border border-white/10 px-3 py-1.5 text-xs text-mist/68">
+                    <span key={tool} className="rounded-md border border-slate-200 px-3 py-1.5 text-xs text-mist/70">
                       {tool}
                     </span>
                   ))}
@@ -329,19 +327,19 @@ export default function Home() {
               </p>
             </SectionHeading>
             <div className="mt-8 grid gap-4">
-              <div className="rounded-lg border border-white/10 bg-white/[0.035] p-5">
+              <div className="rounded-lg border border-slate-200 bg-white p-5 shadow-sm">
                 <div className="flex items-center gap-3">
                   <Mail className="h-5 w-5 text-aqua" aria-hidden="true" />
-                  <p className="font-bold text-white">Contact channels</p>
+                  <p className="font-bold text-ink">Contact channels</p>
                 </div>
                 <p className="mt-3 text-sm leading-7 text-mist/65">
                   Social and email links can be added as soon as the final URLs are supplied. The site will only show real links, never guessed profiles.
                 </p>
               </div>
-              <div className="rounded-lg border border-white/10 bg-white/[0.035] p-5">
+              <div className="rounded-lg border border-slate-200 bg-white p-5 shadow-sm">
                 <div className="flex items-center gap-3">
                   <GraduationCap className="h-5 w-5 text-aqua" aria-hidden="true" />
-                  <p className="font-bold text-white">Current study</p>
+                  <p className="font-bold text-ink">Current study</p>
                 </div>
                 <p className="mt-3 text-sm leading-7 text-mist/65">
                   Mathematics student at Federal University Lokoja, building software and exploring technology alongside school.
