@@ -11,7 +11,7 @@ import {
   UsersRound
 } from "lucide-react";
 
-export const siteUrl = "https://mrpathfinder.online";
+export const siteUrl = "https://www.mrpathfinder.online";
 
 export const navigation = [
   { label: "Home", targetId: "home" },

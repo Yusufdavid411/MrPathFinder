@@ -52,10 +52,10 @@ export default function Home() {
           <div className="reveal">
             <p className="text-sm font-bold uppercase text-aqua">David Yusuf - MrPathFinder</p>
             <h1 className="mt-6 max-w-4xl text-5xl font-black leading-[0.96] text-ink sm:text-6xl lg:text-7xl xl:text-8xl">
-              Building solutions. <span className="gradient-text">Exploring the future.</span> Helping people prepare for it.
+              David Yusuf, MrPathFinder. <span className="gradient-text">Building solutions</span> for the future.
             </h1>
             <p className="mt-7 max-w-2xl text-lg leading-8 text-mist sm:text-xl">
-              I am a software engineer, builder, AI explorer and future-readiness educator working across technology, education, opportunity and human potential.
+              I am a Nigerian software developer, builder, AI explorer and future-readiness educator working across web apps, mobile apps, education, opportunity and human potential.
             </p>
 
             <div className="mt-9 flex flex-col gap-3 sm:flex-row">
