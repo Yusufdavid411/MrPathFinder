@@ -17,6 +17,7 @@ export const navigation = [
   { label: "Home", targetId: "home" },
   { label: "About", targetId: "about" },
   { label: "Projects", targetId: "projects" },
+  { label: "Resume", targetId: "resume" },
   { label: "Speaking", targetId: "speaking" },
   { label: "Contact", targetId: "contact" }
 ];
@@ -120,6 +121,140 @@ export const projects = [
     websiteUrl: "https://www.efata.io/"
   }
 ];
+
+export const resume = {
+  name: "David Yusuf",
+  title: "Software Developer",
+  location: "Lokoja, Nigeria",
+  email: "yusufdavid411@gmail.com",
+  phone: "08066380823",
+  summary:
+    "Software developer focused on building practical web and mobile products with clean interfaces, useful backend systems and real-world business workflows. Currently studying Mathematics at Federal University Lokoja while building products across education, logistics, ministry and business operations.",
+  downloads: [
+    {
+      label: "PDF",
+      href: "/resume/david-yusuf-software-developer-resume.pdf",
+      type: "Best for applications and sharing"
+    },
+    {
+      label: "DOCX",
+      href: "/resume/david-yusuf-software-developer-resume.docx",
+      type: "Editable Word format"
+    },
+    {
+      label: "TXT",
+      href: "/resume/david-yusuf-software-developer-resume.txt",
+      type: "Plain text for portals"
+    }
+  ],
+  experience: [
+    {
+      role: "Full Stack Developer",
+      company: "Unique College of Health Science and Technology",
+      period: "May 2026 - Present",
+      summary:
+        "Building a school management and public web platform for institutional operations, student records and digital visibility.",
+      highlights: [
+        "Developed responsive React interfaces for school-facing pages and administrative workflows.",
+        "Worked on authentication, role-aware access patterns and structured data flows for school operations.",
+        "Built with React, Node.js, Express, PostgreSQL, Prisma, JWT and RBAC concepts."
+      ]
+    },
+    {
+      role: "Mobile App Developer",
+      company: "EFATA App",
+      period: "2026 - Present",
+      summary:
+        "Developing a Flutter logistics application for truck, tipper, tanker and goods movement workflows.",
+      highlights: [
+        "Designed mobile-first logistics flows for service requests and transport coordination.",
+        "Worked with Flutter and Dart to shape a practical cross-platform application experience.",
+        "Structured the app direction around usability, transport categories and operational clarity."
+      ]
+    },
+    {
+      role: "Frontend Developer",
+      company: "EFATA Website",
+      period: "2026",
+      summary:
+        "Built the public EFATA Logistics website with React.js to present services and create contact pathways for customers.",
+      highlights: [
+        "Created responsive service pages for logistics categories and company information.",
+        "Focused on clear layout, trust-building content and simple conversion paths.",
+        "Built with React.js, Vite, responsive CSS and deployment-ready frontend practices."
+      ]
+    },
+    {
+      role: "Full Stack Developer",
+      company: "Spirit Life Ekklesia Network",
+      period: "2026 - Present",
+      summary:
+        "Working on digital products for ministry communication, member engagement and content management.",
+      highlights: [
+        "Built reusable frontend components for public-facing ministry pages and content sections.",
+        "Worked on dashboard and content-management ideas for sermons, events, programs and updates.",
+        "Applied React, Laravel, Flutter, API design and admin workflow thinking across the ecosystem."
+      ]
+    },
+    {
+      role: "Software Developer",
+      company: "StarTrack",
+      period: "2026 - Present",
+      summary:
+        "Developing a business management application for inventory tracking, seller monitoring, sales, returns and reports.",
+      highlights: [
+        "Designed product flows for inventory, seller activity, reports and return management.",
+        "Planned offline-aware business workflows for teams that need reliable day-to-day visibility.",
+        "Built around Flutter, Dart, structured data and practical reporting requirements."
+      ]
+    }
+  ],
+  skills: [
+    {
+      group: "Frontend",
+      items: ["React", "Next.js", "JavaScript", "TypeScript", "Vite", "HTML", "CSS", "Tailwind CSS", "Sass", "Responsive UI"]
+    },
+    {
+      group: "Mobile",
+      items: ["Flutter", "Dart", "Cross-platform apps", "Mobile UI", "Offline-aware workflows"]
+    },
+    {
+      group: "Backend",
+      items: ["Node.js", "Express", "NestJS", "Laravel", "REST APIs", "Authentication", "JWT", "RBAC"]
+    },
+    {
+      group: "Data",
+      items: ["PostgreSQL", "Prisma", "SQLite", "Data modeling", "Reports"]
+    },
+    {
+      group: "Tools and Platforms",
+      items: ["Git", "GitHub", "Vercel", "Render", "Firebase", "Appwrite", "Deployment workflows"]
+    },
+    {
+      group: "Product Engineering",
+      items: ["UI/UX implementation", "Admin dashboards", "School systems", "Logistics systems", "Business tools", "AI-assisted development"]
+    }
+  ],
+  education: [
+    {
+      program: "BSc Mathematics",
+      institution: "Federal University Lokoja",
+      period: "2024 - Present"
+    },
+    {
+      program: "Software Engineering Program",
+      institution: "ALX Software Engineering",
+      period: "2023 - Present"
+    }
+  ],
+  featuredProjects: [
+    "Unique College school management platform",
+    "EFATA Flutter logistics app",
+    "EFATA React.js website",
+    "Spirit Life Ekklesia Network web and app ecosystem",
+    "StarTrack inventory and business management app"
+  ]
+};
 
 export const speakingTopics = [
   "Artificial Intelligence and the changing world",

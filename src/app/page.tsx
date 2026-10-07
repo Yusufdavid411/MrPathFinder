@@ -1,7 +1,10 @@
 import Image from "next/image";
 import {
   ArrowRight,
+  BriefcaseBusiness,
   CheckCircle2,
+  Download,
+  FileText,
   GraduationCap,
   Mail,
   MoveRight
@@ -15,6 +18,7 @@ import {
   focusAreas,
   pillars,
   projects,
+  resume,
   socialLinks,
   speakingTopics
 } from "@/data/site";
@@ -216,6 +220,142 @@ export default function Home() {
             {otherProjects.map((project) => (
               <ProjectCard key={project.slug} project={project} />
             ))}
+          </div>
+        </div>
+      </section>
+
+      <section id="resume" className="py-24">
+        <div className="section-shell">
+          <div className="grid gap-10 lg:grid-cols-[0.82fr_1.18fr] lg:items-start">
+            <div>
+              <SectionHeading eyebrow="Resume" title="Software development resume.">
+                <p>
+                  A current software-focused profile covering my 2026 work experience, developer skills, education and product engineering projects.
+                </p>
+              </SectionHeading>
+              <div className="mt-8 rounded-lg border border-slate-300 bg-white p-6 shadow-sm">
+                <p className="text-sm font-bold uppercase text-aqua">David Yusuf</p>
+                <h3 className="mt-3 text-3xl font-black text-ink">{resume.title}</h3>
+                <p className="mt-4 text-sm leading-7 text-mist">{resume.summary}</p>
+                <div className="mt-6 grid gap-2 text-sm text-mist">
+                  <a href={`mailto:${resume.email}`} className="font-bold text-aqua transition hover:text-ink">
+                    {resume.email}
+                  </a>
+                  <p>{resume.phone}</p>
+                  <p>{resume.location}</p>
+                </div>
+              </div>
+              <div className="mt-5 grid gap-3 sm:grid-cols-3 lg:grid-cols-1">
+                {resume.downloads.map((download) => (
+                  <a
+                    key={download.href}
+                    href={download.href}
+                    download
+                    className="group flex items-center justify-between gap-4 rounded-lg border border-slate-300 bg-white p-4 shadow-sm transition hover:-translate-y-0.5 hover:border-aqua/70 hover:shadow-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-aqua"
+                  >
+                    <span>
+                      <span className="block text-sm font-black text-ink">Download {download.label}</span>
+                      <span className="mt-1 block text-xs font-medium text-mist">{download.type}</span>
+                    </span>
+                    <Download className="h-5 w-5 shrink-0 text-aqua transition group-hover:text-ink" aria-hidden="true" />
+                  </a>
+                ))}
+              </div>
+            </div>
+
+            <div className="rounded-xl border border-slate-300 bg-white shadow-sm">
+              <div className="border-b border-slate-300 p-6 sm:p-8">
+                <div className="flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between">
+                  <div>
+                    <p className="text-sm font-bold uppercase text-aqua">Latest developer resume</p>
+                    <h3 className="mt-3 text-3xl font-black text-ink sm:text-4xl">{resume.name}</h3>
+                    <p className="mt-2 text-lg font-bold text-mist">{resume.title}</p>
+                  </div>
+                  <div className="flex items-center gap-2 rounded-md border border-slate-300 bg-slate-50 px-3 py-2 text-xs font-bold uppercase text-mist">
+                    <FileText className="h-4 w-4 text-aqua" aria-hidden="true" />
+                    2026 - Present
+                  </div>
+                </div>
+              </div>
+
+              <div className="grid gap-8 p-6 sm:p-8">
+                <div>
+                  <div className="flex items-center gap-3">
+                    <BriefcaseBusiness className="h-5 w-5 text-aqua" aria-hidden="true" />
+                    <h4 className="text-lg font-black uppercase text-ink">Experience</h4>
+                  </div>
+                  <div className="mt-5 grid gap-5">
+                    {resume.experience.map((item) => (
+                      <article key={`${item.company}-${item.role}`} className="rounded-lg border border-slate-300 bg-slate-50 p-5">
+                        <div className="flex flex-col gap-2 sm:flex-row sm:items-start sm:justify-between">
+                          <div>
+                            <h5 className="text-lg font-black text-ink">{item.role}</h5>
+                            <p className="mt-1 text-sm font-bold text-aqua">{item.company}</p>
+                          </div>
+                          <p className="text-xs font-bold uppercase text-mist">{item.period}</p>
+                        </div>
+                        <p className="mt-4 text-sm leading-7 text-mist">{item.summary}</p>
+                        <ul className="mt-4 grid gap-2">
+                          {item.highlights.map((highlight) => (
+                            <li key={highlight} className="flex gap-3 text-sm leading-6 text-mist">
+                              <CheckCircle2 className="mt-1 h-4 w-4 shrink-0 text-aqua" aria-hidden="true" />
+                              <span>{highlight}</span>
+                            </li>
+                          ))}
+                        </ul>
+                      </article>
+                    ))}
+                  </div>
+                </div>
+
+                <div>
+                  <div className="flex items-center gap-3">
+                    <FileText className="h-5 w-5 text-aqua" aria-hidden="true" />
+                    <h4 className="text-lg font-black uppercase text-ink">Skills</h4>
+                  </div>
+                  <div className="mt-5 grid gap-4 md:grid-cols-2">
+                    {resume.skills.map((group) => (
+                      <div key={group.group} className="rounded-lg border border-slate-300 bg-white p-4">
+                        <h5 className="font-black text-ink">{group.group}</h5>
+                        <div className="mt-3 flex flex-wrap gap-2">
+                          {group.items.map((skill) => (
+                            <span key={skill} className="rounded-md border border-slate-300 bg-slate-50 px-3 py-1 text-xs font-medium text-mist">
+                              {skill}
+                            </span>
+                          ))}
+                        </div>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+
+                <div className="grid gap-5 md:grid-cols-2">
+                  <div>
+                    <h4 className="text-lg font-black uppercase text-ink">Education</h4>
+                    <div className="mt-4 grid gap-3">
+                      {resume.education.map((item) => (
+                        <div key={item.program} className="rounded-lg border border-slate-300 bg-white p-4">
+                          <p className="font-black text-ink">{item.program}</p>
+                          <p className="mt-1 text-sm text-mist">{item.institution}</p>
+                          <p className="mt-2 text-xs font-bold uppercase text-aqua">{item.period}</p>
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+                  <div>
+                    <h4 className="text-lg font-black uppercase text-ink">Selected projects</h4>
+                    <ul className="mt-4 grid gap-3">
+                      {resume.featuredProjects.map((project) => (
+                        <li key={project} className="flex gap-3 rounded-lg border border-slate-300 bg-white p-4 text-sm leading-6 text-mist">
+                          <CheckCircle2 className="mt-1 h-4 w-4 shrink-0 text-aqua" aria-hidden="true" />
+                          <span>{project}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </section>
