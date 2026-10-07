@@ -96,28 +96,27 @@ export const projects = [
   },
   {
     slug: "efata",
-    name: "EFATA",
-    category: "Featured Build",
-    status: "Active Development",
-    tag: "Active",
+    name: "EFATA App",
+    category: "Mobile App",
+    status: "App Under Development",
+    tag: "Under Development",
     summary:
-      "A logistics technology project for commercial transportation, goods movement and contract logistics.",
+      "A Flutter logistics app under development for commercial transportation, goods movement and contract logistics.",
     details:
-      "The wider EFATA ecosystem includes a Flutter application and a public web platform covering truck, tipper, tanker and goods logistics.",
-    technologies: ["Flutter", "React", "Logistics", "Transport", "Service Requests"],
-    websiteUrl: "https://www.efata.io/"
+      "The app side of EFATA is being built to support truck, tipper, tanker and goods logistics workflows from a mobile experience.",
+    technologies: ["Flutter", "Dart", "Logistics", "Transport", "Service Requests"]
   },
   {
     slug: "efata-projects",
-    name: "EFATA Projects",
-    category: "Featured Build",
-    status: "Built / Active",
+    name: "EFATA Website",
+    category: "React.js Website",
+    status: "Website Built",
     tag: "Built",
     summary:
-      "The public-facing EFATA project work, including web pages and service flows for EFATA Logistics.",
+      "The already-built public website for EFATA Logistics, created with React.js to present services and help visitors make contact.",
     details:
-      "Built to make EFATA Logistics easier to understand, trust and contact from the web, while keeping the broader logistics product ecosystem visible.",
-    technologies: ["React", "Vite", "Responsive UI", "Service Pages"],
+      "This website makes EFATA Logistics easier to understand from the web, with service information, trust-building content and contact pathways.",
+    technologies: ["React.js", "Vite", "Responsive UI", "Service Pages"],
     websiteUrl: "https://www.efata.io/"
   }
 ];
