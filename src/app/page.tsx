@@ -35,7 +35,17 @@ export default function Home() {
     <main id="home">
       <div className="noise" aria-hidden="true" />
 
-      <section className="relative overflow-hidden pb-24 pt-32 sm:pt-36 lg:min-h-screen lg:pb-28 lg:pt-40">
+      <section className="relative isolate overflow-hidden pb-24 pt-32 sm:pt-36 lg:min-h-screen lg:pb-28 lg:pt-40">
+        <Image
+          src="/images/hero-background.jpg"
+          alt=""
+          fill
+          preload
+          sizes="100vw"
+          className="absolute inset-0 -z-20 h-full w-full object-cover object-[50%_42%] opacity-30"
+        />
+        <div className="absolute inset-0 -z-10 bg-[linear-gradient(90deg,rgba(5,7,13,0.98)_0%,rgba(5,7,13,0.88)_48%,rgba(5,7,13,0.58)_100%)]" aria-hidden="true" />
+        <div className="absolute inset-0 -z-10 bg-[radial-gradient(circle_at_18%_20%,rgba(45,212,191,0.26),transparent_24rem),radial-gradient(circle_at_84%_12%,rgba(139,92,246,0.22),transparent_26rem)]" aria-hidden="true" />
         <div className="absolute inset-x-0 top-20 h-px soft-line" aria-hidden="true" />
         <div className="section-shell grid items-center gap-12 lg:grid-cols-[1.04fr_0.96fr]">
           <div className="reveal">
@@ -100,7 +110,7 @@ export default function Home() {
                   alt="David Yusuf standing outdoors in warm light"
                   width={1440}
                   height={1800}
-                  priority
+                  preload
                   className="aspect-[4/5] w-full object-cover object-[50%_28%]"
                 />
               </div>
