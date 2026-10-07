@@ -265,6 +265,34 @@ export const speakingTopics = [
   "Technology, entrepreneurship and purposeful learning"
 ];
 
+export const speakingPhotos = [
+  {
+    src: "/images/teaching-session-01.jpg",
+    alt: "Students learning web development with laptops during a practical class",
+    caption: "Hands-on web development class"
+  },
+  {
+    src: "/images/teaching-session-02.jpg",
+    alt: "David Yusuf guiding students during a practical technology session",
+    caption: "Teaching practical digital skills"
+  },
+  {
+    src: "/images/teaching-session-03.jpg",
+    alt: "David Yusuf explaining a coding concept to students in a training room",
+    caption: "Explaining code and product thinking"
+  },
+  {
+    src: "/images/teaching-session-04.jpg",
+    alt: "Students working together on a laptop during a technology workshop",
+    caption: "Supporting learners one-on-one"
+  },
+  {
+    src: "/images/teaching-session-05.jpg",
+    alt: "Students practicing with laptops during a training session",
+    caption: "Students practicing what they learn"
+  }
+];
+
 export const drives = [
   { title: "Technology", icon: Sparkles, text: "Using software as a practical tool for solving visible problems." },
   { title: "Opportunity", icon: Lightbulb, text: "Helping people notice possibilities early enough to prepare for them." },

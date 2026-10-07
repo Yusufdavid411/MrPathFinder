@@ -20,6 +20,7 @@ import {
   projects,
   resume,
   socialLinks,
+  speakingPhotos,
   speakingTopics
 } from "@/data/site";
 import { SocialIcon } from "@/lib/icons";
@@ -360,31 +361,68 @@ export default function Home() {
         </div>
       </section>
 
-      <section id="speaking" className="py-24">
-        <div className="section-shell grid gap-12 lg:grid-cols-[1fr_0.9fr] lg:items-center">
-          <div>
-            <SectionHeading eyebrow="Speaking and teaching" title="Before You Graduate is a conversation students need early.">
-              <p>
+      <section id="speaking" className="relative isolate overflow-hidden py-24 text-white">
+        <Image
+          src="/images/speaking-background.jpg"
+          alt=""
+          fill
+          sizes="100vw"
+          className="absolute inset-0 -z-20 h-full w-full object-cover object-[50%_38%]"
+        />
+        <div className="absolute inset-0 -z-10 bg-[linear-gradient(90deg,rgba(15,23,42,0.94)_0%,rgba(15,23,42,0.82)_48%,rgba(15,23,42,0.66)_100%)]" aria-hidden="true" />
+        <div className="absolute inset-0 -z-10 bg-[radial-gradient(circle_at_18%_20%,rgba(20,184,166,0.25),transparent_26rem),radial-gradient(circle_at_82%_82%,rgba(245,158,11,0.22),transparent_22rem)]" aria-hidden="true" />
+        <div className="section-shell">
+          <div className="grid gap-12 lg:grid-cols-[1fr_0.9fr] lg:items-center">
+            <div>
+              <p className="text-sm font-bold uppercase text-teal-200">Speaking and teaching</p>
+              <h2 className="mt-4 max-w-3xl text-3xl font-black text-white sm:text-4xl lg:text-5xl">
+                Before You Graduate is a conversation students need early.
+              </h2>
+              <p className="mt-5 max-w-2xl text-base leading-8 text-slate-100 sm:text-lg">
                 I enjoy conversations that leave students thinking differently about their future long after the event ends.
               </p>
-            </SectionHeading>
-            <p className="mt-7 text-base leading-8 text-mist">
-              This is not another generic digital skills talk. It is about the changing world, AI, technology, career disruption, communication, opportunity, personal responsibility and what life after school may actually require.
-            </p>
-            <ScrollLink
-              targetId="contact"
-              className="mt-8 inline-flex items-center gap-2 rounded-md bg-ink px-6 py-4 text-sm font-bold text-white transition hover:bg-aqua hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-aqua"
-            >
-              Invite Me to Speak
-              <MoveRight className="h-4 w-4" aria-hidden="true" />
-            </ScrollLink>
-          </div>
-          <div className="grid gap-3">
-            {speakingTopics.map((topic) => (
-              <div key={topic} className="flex items-start gap-3 rounded-md border border-slate-300 bg-white p-4 shadow-sm">
-                <CheckCircle2 className="mt-1 h-5 w-5 shrink-0 text-aqua" aria-hidden="true" />
-                <p className="text-sm leading-6 text-mist">{topic}</p>
+              <p className="mt-7 max-w-2xl text-base leading-8 text-slate-200">
+                This is not another generic digital skills talk. It is about the changing world, AI, technology, career disruption, communication, opportunity, personal responsibility and what life after school may actually require.
+              </p>
+              <ScrollLink
+                targetId="contact"
+                className="mt-8 inline-flex items-center gap-2 rounded-md bg-white px-6 py-4 text-sm font-bold text-ink transition hover:bg-aqua hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
+              >
+                Invite Me to Speak
+                <MoveRight className="h-4 w-4" aria-hidden="true" />
+              </ScrollLink>
+            </div>
+            <div className="rounded-xl border border-white/20 bg-white/12 p-5 shadow-2xl backdrop-blur-md sm:p-6">
+              <h3 className="text-lg font-black uppercase text-white">Topics I speak on</h3>
+              <div className="mt-5 grid gap-3">
+                {speakingTopics.map((topic) => (
+                  <div key={topic} className="flex items-start gap-3 rounded-md border border-white/18 bg-white/10 p-4">
+                    <CheckCircle2 className="mt-1 h-5 w-5 shrink-0 text-teal-200" aria-hidden="true" />
+                    <p className="text-sm leading-6 text-slate-100">{topic}</p>
+                  </div>
+                ))}
               </div>
+            </div>
+          </div>
+
+          <div className="mt-12 grid gap-4 md:grid-cols-2 lg:grid-cols-5">
+            {speakingPhotos.map((photo, index) => (
+              <figure
+                key={photo.src}
+                className={index === 0 ? "overflow-hidden rounded-lg border border-white/18 bg-white/10 shadow-2xl md:col-span-2 lg:col-span-2" : "overflow-hidden rounded-lg border border-white/18 bg-white/10 shadow-2xl"}
+              >
+                <Image
+                  src={photo.src}
+                  alt={photo.alt}
+                  width={1920}
+                  height={1080}
+                  sizes={index === 0 ? "(max-width: 1024px) 100vw, 40vw" : "(max-width: 1024px) 50vw, 20vw"}
+                  className="aspect-[4/3] w-full object-cover"
+                />
+                <figcaption className="px-4 py-3 text-xs font-bold uppercase text-slate-100">
+                  {photo.caption}
+                </figcaption>
+              </figure>
             ))}
           </div>
         </div>
@@ -401,21 +439,21 @@ export default function Home() {
             <div className="mt-8 grid gap-4">
               <div className="rounded-lg border border-slate-300 bg-white p-5 shadow-sm">
                 <div className="flex items-center gap-3">
-                  <Mail className="h-5 w-5 text-aqua" aria-hidden="true" />
-                  <p className="font-bold text-ink">Email</p>
-                </div>
-                <a href="mailto:yusufdavid411@gmail.com" className="mt-3 inline-flex text-sm font-bold text-aqua transition hover:text-ink">
-                  yusufdavid411@gmail.com
-                </a>
-              </div>
-              <div className="rounded-lg border border-slate-300 bg-white p-5 shadow-sm">
-                <div className="flex items-center gap-3">
                   <GraduationCap className="h-5 w-5 text-aqua" aria-hidden="true" />
                   <p className="font-bold text-ink">Current study</p>
                 </div>
                 <p className="mt-3 text-sm leading-7 text-mist">
                   Mathematics student at Federal University Lokoja, building software and exploring technology alongside school.
                 </p>
+              </div>
+              <div className="rounded-lg border border-slate-300 bg-white p-5 shadow-sm">
+                <div className="flex items-center gap-3">
+                  <Mail className="h-5 w-5 text-aqua" aria-hidden="true" />
+                  <p className="font-bold text-ink">Email</p>
+                </div>
+                <a href="mailto:yusufdavid411@gmail.com" className="mt-3 inline-flex text-sm font-bold text-aqua transition hover:text-ink">
+                  yusufdavid411@gmail.com
+                </a>
               </div>
             </div>
           </div>
