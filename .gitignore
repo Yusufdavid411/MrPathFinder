@@ -9,3 +9,5 @@ dist
 coverage
 tsconfig.tsbuildinfo
 tmp/
+.agents/
+skills-lock.json
