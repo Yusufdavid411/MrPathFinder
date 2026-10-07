@@ -4,18 +4,18 @@ import { SocialIcon } from "@/lib/icons";
 
 export function Footer() {
   return (
-    <footer className="border-t border-slate-200 bg-white">
+    <footer className="border-t border-slate-300 bg-white">
       <div className="mx-auto grid max-w-7xl gap-8 px-5 py-10 sm:px-6 lg:grid-cols-[1.1fr_1fr] lg:px-8">
         <div>
           <p className="text-xl font-black text-ink">MrPathFinder</p>
-          <p className="mt-3 max-w-md text-sm leading-7 text-mist/70">
+          <p className="mt-3 max-w-md text-sm leading-7 text-mist">
             Building solutions. Exploring the future. Helping young people prepare for what is next.
           </p>
         </div>
         <div className="flex flex-col gap-6 lg:items-end">
           <div className="flex flex-wrap gap-x-5 gap-y-3">
             {navigation.map((item) => (
-              <Link key={item.href} href={item.href} className="text-sm text-mist/70 transition hover:text-ink">
+              <Link key={item.href} href={item.href} className="text-sm text-mist transition hover:text-ink">
                 {item.label}
               </Link>
             ))}
@@ -29,7 +29,7 @@ export function Footer() {
                   target="_blank"
                   rel="noreferrer"
                   aria-label={item.label}
-                  className="grid h-10 w-10 place-items-center rounded-md border border-slate-200 text-mist transition hover:border-aqua/50 hover:text-ink"
+                  className="grid h-10 w-10 place-items-center rounded-md border border-slate-300 text-mist transition hover:border-aqua/50 hover:text-ink"
                 >
                   <SocialIcon icon={item.icon} />
                 </a>
@@ -38,7 +38,7 @@ export function Footer() {
           ) : null}
         </div>
       </div>
-      <div className="border-t border-slate-200 px-5 py-5 text-center text-xs text-mist/55">
+      <div className="border-t border-slate-300 px-5 py-5 text-center text-xs text-mist">
         Copyright {new Date().getFullYear()} David Yusuf / MrPathFinder. All rights reserved.
       </div>
     </footer>

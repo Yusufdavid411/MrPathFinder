@@ -18,7 +18,6 @@ export const navigation = [
   { label: "About", href: "#about" },
   { label: "Projects", href: "#projects" },
   { label: "Speaking", href: "#speaking" },
-  { label: "Insights", href: "#insights" },
   { label: "Contact", href: "#contact" }
 ];
 
@@ -33,7 +32,7 @@ export const pillars = [
     title: "Build",
     icon: Code2,
     summary:
-      "I turn real problems into practical digital products, from web platforms and mobile apps to automation systems and AI experiments."
+      "I turn real problems into practical digital products, from web platforms and mobile apps to automation systems."
   },
   {
     title: "Explore",
@@ -126,52 +125,6 @@ export const speakingTopics = [
   "Digital opportunity and student development",
   "Career preparation, mindset and communication",
   "Technology, entrepreneurship and purposeful learning"
-];
-
-export const insightThemes = [
-  "AI and humans",
-  "Future jobs",
-  "Education beyond certificates",
-  "Technology and opportunity",
-  "Future of money",
-  "Robotics and future cities"
-];
-
-export const journey = [
-  "Curious about technology",
-  "Learning software engineering",
-  "Building practice projects",
-  "Building real products",
-  "Exploring AI",
-  "Teaching and sharing",
-  "Building MrPathFinder"
-];
-
-export const toolGroups = [
-  {
-    title: "Frontend",
-    tools: ["React", "Next.js", "JavaScript", "TypeScript", "HTML", "CSS"]
-  },
-  {
-    title: "Mobile",
-    tools: ["Flutter", "Dart"]
-  },
-  {
-    title: "Backend",
-    tools: ["Node.js", "Express", "NestJS"]
-  },
-  {
-    title: "Data",
-    tools: ["PostgreSQL", "Prisma", "SQLite"]
-  },
-  {
-    title: "Platforms",
-    tools: ["Git", "GitHub", "Vercel", "Render", "Appwrite", "Firebase"]
-  },
-  {
-    title: "Interests",
-    tools: ["Artificial Intelligence", "Automation", "Product Development", "Software Architecture", "Emerging Technology"]
-  }
 ];
 
 export const drives = [

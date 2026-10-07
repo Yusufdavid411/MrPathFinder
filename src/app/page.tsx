@@ -2,7 +2,6 @@ import Image from "next/image";
 import Link from "next/link";
 import {
   ArrowRight,
-  BookOpen,
   CheckCircle2,
   GraduationCap,
   Mail,
@@ -14,13 +13,10 @@ import { SectionHeading } from "@/components/SectionHeading";
 import {
   drives,
   focusAreas,
-  insightThemes,
-  journey,
   pillars,
   projects,
   socialLinks,
-  speakingTopics,
-  toolGroups
+  speakingTopics
 } from "@/data/site";
 import { SocialIcon } from "@/lib/icons";
 
@@ -53,14 +49,14 @@ export default function Home() {
             <h1 className="mt-6 max-w-4xl text-5xl font-black leading-[0.96] text-ink sm:text-6xl lg:text-7xl xl:text-8xl">
               Building solutions. <span className="gradient-text">Exploring the future.</span> Helping people prepare for it.
             </h1>
-            <p className="mt-7 max-w-2xl text-lg leading-8 text-mist/76 sm:text-xl">
+            <p className="mt-7 max-w-2xl text-lg leading-8 text-mist sm:text-xl">
               I am a software engineer, builder, AI explorer and future-readiness educator working across technology, education, opportunity and human potential.
             </p>
 
             <div className="mt-9 flex flex-col gap-3 sm:flex-row">
               <Link
                 href="#projects"
-                className="inline-flex h-12 items-center justify-center gap-2 rounded-md bg-ink px-6 py-4 text-sm font-bold text-white transition hover:bg-aqua hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-aqua"
+                className="inline-flex h-12 items-center justify-center gap-2 rounded-md bg-ink px-6 py-4 text-sm font-bold text-white transition hover:bg-aqua hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-aqua"
               >
                 Explore My Work
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
@@ -75,7 +71,7 @@ export default function Home() {
 
             <div className="mt-10 grid grid-cols-2 gap-3 sm:flex sm:flex-wrap">
               {focusAreas.map((area) => (
-                <div key={area.label} className="flex items-center gap-2 rounded-md border border-slate-200 bg-white px-3 py-3 text-sm text-mist shadow-sm">
+                <div key={area.label} className="flex items-center gap-2 rounded-md border border-slate-300 bg-white px-3 py-3 text-sm text-mist shadow-sm">
                   <area.icon className="h-4 w-4 text-aqua" aria-hidden="true" />
                   {area.label}
                 </div>
@@ -91,7 +87,7 @@ export default function Home() {
                     target="_blank"
                     rel="noreferrer"
                     aria-label={item.label}
-                    className="grid h-11 w-11 place-items-center rounded-md border border-slate-200 text-mist transition hover:border-aqua/50 hover:text-ink"
+                    className="grid h-11 w-11 place-items-center rounded-md border border-slate-300 text-mist transition hover:border-aqua/50 hover:text-ink"
                   >
                     <SocialIcon icon={item.icon} />
                   </a>
@@ -109,13 +105,13 @@ export default function Home() {
                   width={1440}
                   height={1800}
                   preload
-                  className="aspect-[4/5] w-full object-cover object-[50%_28%]"
+                  className="clear-photo aspect-[4/5] w-full object-cover object-[50%_28%]"
                 />
               </div>
             </div>
-            <div className="absolute -bottom-7 left-5 right-5 rounded-lg border border-slate-200 bg-white/92 p-5 shadow-2xl backdrop-blur-xl sm:left-10 sm:right-10">
+            <div className="absolute -bottom-7 left-5 right-5 rounded-lg border border-slate-300 bg-white/92 p-5 shadow-2xl backdrop-blur-xl sm:left-10 sm:right-10">
               <p className="text-xs font-bold uppercase text-aqua">I build. I explore. I guide.</p>
-              <p className="mt-2 text-sm leading-6 text-mist/80">
+              <p className="mt-2 text-sm leading-6 text-mist">
                 A personal brand at the intersection of software, AI, students and the future of work.
               </p>
             </div>
@@ -125,9 +121,9 @@ export default function Home() {
 
       <section className="py-20">
         <div className="section-shell">
-          <div className="grid gap-10 border-y border-slate-200 py-14 lg:grid-cols-[0.85fr_1.15fr] lg:items-center">
+          <div className="grid gap-10 border-y border-slate-300 py-14 lg:grid-cols-[0.85fr_1.15fr] lg:items-center">
             <SectionHeading eyebrow="More than one path" title="Technology is the foundation, not the whole story." />
-            <p className="text-xl leading-9 text-mist/78">
+            <p className="text-xl leading-9 text-mist">
               MrPathFinder is about building useful software, studying where technology is taking the world, and helping students prepare before life forces them to. The goal is not to look finished. It is to keep learning in public, building seriously and guiding others with honesty.
             </p>
           </div>
@@ -143,12 +139,12 @@ export default function Home() {
           </SectionHeading>
           <div className="mt-12 grid gap-5 md:grid-cols-3">
             {pillars.map((pillar, index) => (
-              <article key={pillar.title} className="reveal rounded-lg border border-slate-200 bg-white p-6 shadow-sm" style={{ animationDelay: `${index * 90}ms` }}>
+              <article key={pillar.title} className="reveal rounded-lg border border-slate-300 bg-white p-6 shadow-sm" style={{ animationDelay: `${index * 90}ms` }}>
                 <div className="grid h-12 w-12 place-items-center rounded-md border border-aqua/25 bg-aqua/10 text-aqua">
                   <pillar.icon className="h-6 w-6" aria-hidden="true" />
                 </div>
                 <h3 className="mt-7 text-2xl font-black uppercase text-ink">{pillar.title}</h3>
-                <p className="mt-4 text-sm leading-7 text-mist/68">{pillar.summary}</p>
+                <p className="mt-4 text-sm leading-7 text-mist">{pillar.summary}</p>
               </article>
             ))}
           </div>
@@ -164,7 +160,7 @@ export default function Home() {
                 alt="David Yusuf smiling on campus"
                 width={1440}
                 height={1800}
-                className="aspect-[4/5] w-full rounded-xl object-cover object-[50%_28%]"
+                className="clear-photo aspect-[4/5] w-full rounded-xl object-cover object-[50%_28%]"
               />
             </div>
           </div>
@@ -174,9 +170,9 @@ export default function Home() {
                 I am David Yusuf, a Nigerian software engineer and Mathematics student at Federal University Lokoja. I build digital products while studying artificial intelligence, emerging technology, education, entrepreneurship and the future of work.
               </p>
             </SectionHeading>
-            <div className="mt-7 space-y-5 text-base leading-8 text-mist/72">
+            <div className="mt-7 space-y-5 text-base leading-8 text-mist">
               <p>
-                My story is still being written. I am not trying to pretend I have arrived. I am building in public, learning, experimenting, creating real products and paying attention to what young people need before they leave school.
+                My story is still being written. I am not trying to pretend I have arrived. I am building in public, learning, creating real products and paying attention to what young people need before they leave school.
               </p>
               <p>
                 I care about education beyond certificates. Students need to understand how the world is changing, what technology is making possible, how opportunities move, and what kind of person they are becoming before graduation arrives.
@@ -184,12 +180,12 @@ export default function Home() {
             </div>
             <div className="mt-8 grid gap-3 sm:grid-cols-2">
               {drives.map((item) => (
-                <div key={item.title} className="rounded-md border border-slate-200 bg-white p-4 shadow-sm">
+                <div key={item.title} className="rounded-md border border-slate-300 bg-white p-4 shadow-sm">
                   <div className="flex items-center gap-3">
                     <item.icon className="h-5 w-5 text-aqua" aria-hidden="true" />
                     <h3 className="font-bold text-ink">{item.title}</h3>
                   </div>
-                  <p className="mt-3 text-sm leading-6 text-mist/62">{item.text}</p>
+                  <p className="mt-3 text-sm leading-6 text-mist">{item.text}</p>
                 </div>
               ))}
             </div>
@@ -200,13 +196,13 @@ export default function Home() {
       <section id="projects" className="py-24">
         <div className="section-shell">
           <div className="grid gap-8 lg:grid-cols-[0.9fr_1.1fr] lg:items-end">
-            <SectionHeading eyebrow="Projects" title="Serious builds, experiments and the learning path behind them.">
+            <SectionHeading eyebrow="Projects" title="Selected work I am building and growing.">
               <p>
-                The work is grouped by maturity so real products stay visible while experiments remain honest about what they are.
+                A focused view of the projects that currently matter most to my public work and learning path.
               </p>
             </SectionHeading>
-            <p className="text-base leading-8 text-mist/65 lg:pb-2">
-              These are not presented as inflated trophies. They are evidence of a builder learning through real constraints, practical problems and future-focused experiments.
+            <p className="text-base leading-8 text-mist lg:pb-2">
+              Each project reflects a real direction I am working on, from institutional systems and logistics products to ministry and student-focused technology.
             </p>
           </div>
 
@@ -232,12 +228,12 @@ export default function Home() {
                 I enjoy conversations that leave students thinking differently about their future long after the event ends.
               </p>
             </SectionHeading>
-            <p className="mt-7 text-base leading-8 text-mist/70">
+            <p className="mt-7 text-base leading-8 text-mist">
               This is not another generic digital skills talk. It is about the changing world, AI, technology, career disruption, communication, opportunity, personal responsibility and what life after school may actually require.
             </p>
             <Link
               href="#contact"
-              className="mt-8 inline-flex items-center gap-2 rounded-md bg-ink px-6 py-4 text-sm font-bold text-white transition hover:bg-aqua hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-aqua"
+              className="mt-8 inline-flex items-center gap-2 rounded-md bg-ink px-6 py-4 text-sm font-bold text-white transition hover:bg-aqua hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-aqua"
             >
               Invite Me to Speak
               <MoveRight className="h-4 w-4" aria-hidden="true" />
@@ -245,73 +241,9 @@ export default function Home() {
           </div>
           <div className="grid gap-3">
             {speakingTopics.map((topic) => (
-              <div key={topic} className="flex items-start gap-3 rounded-md border border-slate-200 bg-white p-4 shadow-sm">
+              <div key={topic} className="flex items-start gap-3 rounded-md border border-slate-300 bg-white p-4 shadow-sm">
                 <CheckCircle2 className="mt-1 h-5 w-5 shrink-0 text-aqua" aria-hidden="true" />
-                <p className="text-sm leading-6 text-mist/72">{topic}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section id="insights" className="py-24">
-        <div className="section-shell">
-          <div className="rounded-xl border border-slate-200 bg-gradient-to-br from-white via-slate-50 to-aqua/10 p-6 shadow-sm sm:p-10 lg:p-12">
-            <div className="grid gap-10 lg:grid-cols-[0.9fr_1.1fr] lg:items-center">
-              <SectionHeading eyebrow="Insights" title="Ideas I am exploring.">
-                <p>
-                  Technology changes quickly. I use this space to think, learn and share what I am discovering about where the world may be heading.
-                </p>
-              </SectionHeading>
-              <div className="grid gap-3 sm:grid-cols-2">
-                {insightThemes.map((theme) => (
-                  <div key={theme} className="flex items-center gap-3 rounded-md border border-slate-200 bg-white px-4 py-4">
-                    <BookOpen className="h-5 w-5 text-aqua" aria-hidden="true" />
-                    <span className="text-sm font-semibold text-mist/78">{theme}</span>
-                  </div>
-                ))}
-              </div>
-            </div>
-            <Link href="/insights" className="mt-8 inline-flex items-center gap-2 text-sm font-bold text-ink transition hover:text-aqua">
-              Open insights index
-              <ArrowRight className="h-4 w-4" aria-hidden="true" />
-            </Link>
-          </div>
-        </div>
-      </section>
-
-      <section id="journey" className="py-24">
-        <div className="section-shell">
-          <SectionHeading eyebrow="Journey" title="A path still being built." align="center">
-            <p>
-              The direction matters as much as the destination: learning, building, experimenting, sharing and growing into the brand.
-            </p>
-          </SectionHeading>
-          <div className="mt-12 grid gap-4 md:grid-cols-7">
-            {journey.map((step, index) => (
-              <div key={step} className="relative rounded-lg border border-slate-200 bg-white p-4 shadow-sm">
-                <span className="text-xs font-black text-aqua">{String(index + 1).padStart(2, "0")}</span>
-                <p className="mt-4 text-sm font-bold uppercase leading-6 text-ink">{step}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section className="py-24">
-        <div className="section-shell">
-          <SectionHeading eyebrow="Tools I build with" title="A practical stack for web, mobile, backend and experiments." />
-          <div className="mt-10 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
-            {toolGroups.map((group) => (
-              <div key={group.title} className="rounded-lg border border-slate-200 bg-white p-5 shadow-sm">
-                <h3 className="text-lg font-black text-ink">{group.title}</h3>
-                <div className="mt-4 flex flex-wrap gap-2">
-                  {group.tools.map((tool) => (
-                    <span key={tool} className="rounded-md border border-slate-200 px-3 py-1.5 text-xs text-mist/70">
-                      {tool}
-                    </span>
-                  ))}
-                </div>
+                <p className="text-sm leading-6 text-mist">{topic}</p>
               </div>
             ))}
           </div>
@@ -323,25 +255,25 @@ export default function Home() {
           <div>
             <SectionHeading eyebrow="Contact" title="Have an idea worth building or a room worth speaking to?">
               <p>
-                Reach out for software projects, websites, mobile apps, AI-related experiments, speaking invitations, workshops, student programs, partnerships or thoughtful technology conversations.
+                Reach out for software projects, websites, mobile apps, speaking invitations, workshops, student programs, partnerships or thoughtful technology conversations.
               </p>
             </SectionHeading>
             <div className="mt-8 grid gap-4">
-              <div className="rounded-lg border border-slate-200 bg-white p-5 shadow-sm">
+              <div className="rounded-lg border border-slate-300 bg-white p-5 shadow-sm">
                 <div className="flex items-center gap-3">
                   <Mail className="h-5 w-5 text-aqua" aria-hidden="true" />
-                  <p className="font-bold text-ink">Contact channels</p>
+                  <p className="font-bold text-ink">Email</p>
                 </div>
-                <p className="mt-3 text-sm leading-7 text-mist/65">
-                  Social and email links can be added as soon as the final URLs are supplied. The site will only show real links, never guessed profiles.
-                </p>
+                <a href="mailto:yusufdavid411@gmail.com" className="mt-3 inline-flex text-sm font-bold text-aqua transition hover:text-ink">
+                  yusufdavid411@gmail.com
+                </a>
               </div>
-              <div className="rounded-lg border border-slate-200 bg-white p-5 shadow-sm">
+              <div className="rounded-lg border border-slate-300 bg-white p-5 shadow-sm">
                 <div className="flex items-center gap-3">
                   <GraduationCap className="h-5 w-5 text-aqua" aria-hidden="true" />
                   <p className="font-bold text-ink">Current study</p>
                 </div>
-                <p className="mt-3 text-sm leading-7 text-mist/65">
+                <p className="mt-3 text-sm leading-7 text-mist">
                   Mathematics student at Federal University Lokoja, building software and exploring technology alongside school.
                 </p>
               </div>
