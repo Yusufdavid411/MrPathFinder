@@ -66,7 +66,8 @@ export const projects = [
       "A digital platform direction for Spirit Life Ekklesia Network, supporting ministry communication, visibility and online engagement.",
     details:
       "Planned around a clear public presence for the ministry, with room for programs, messages, updates, contact pathways and future digital tools.",
-    technologies: ["Web Platform", "Responsive UI", "Content", "Community"]
+    technologies: ["Web Platform", "Responsive UI", "Content", "Community"],
+    websiteUrl: "https://www.spiritlifeekklesianetwork.org/"
   },
   {
     slug: "unique-college",
@@ -79,7 +80,7 @@ export const projects = [
     details:
       "Designed as an institutional platform with authentication, role-based administration, student records and scalable school operations in mind.",
     technologies: ["React", "Node.js", "Express", "PostgreSQL", "Prisma", "JWT", "RBAC"],
-    websiteUrl: "https://unicohstech.org/"
+    websiteUrl: "https://uniquecollegekwali.vercel.app/"
   },
   {
     slug: "startrack",
@@ -103,7 +104,8 @@ export const projects = [
       "A logistics technology project for commercial transportation, goods movement and contract logistics.",
     details:
       "The wider EFATA ecosystem includes a Flutter application and a public web platform covering truck, tipper, tanker and goods logistics.",
-    technologies: ["Flutter", "React", "Logistics", "Transport", "Service Requests"]
+    technologies: ["Flutter", "React", "Logistics", "Transport", "Service Requests"],
+    websiteUrl: "https://www.efata.io/"
   },
   {
     slug: "efata-projects",
@@ -115,7 +117,8 @@ export const projects = [
       "The public-facing EFATA project work, including web pages and service flows for EFATA Logistics.",
     details:
       "Built to make EFATA Logistics easier to understand, trust and contact from the web, while keeping the broader logistics product ecosystem visible.",
-    technologies: ["React", "Vite", "Responsive UI", "Service Pages"]
+    technologies: ["React", "Vite", "Responsive UI", "Service Pages"],
+    websiteUrl: "https://www.efata.io/"
   }
 ];
 
