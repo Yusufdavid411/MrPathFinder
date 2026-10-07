@@ -1,0 +1,24 @@
+import { Facebook, Github, Instagram, Linkedin, MessageCircle, Twitter, Youtube } from "lucide-react";
+
+export function SocialIcon({ icon }: { icon: string }) {
+  const className = "h-5 w-5";
+
+  switch (icon) {
+    case "github":
+      return <Github className={className} aria-hidden="true" />;
+    case "linkedin":
+      return <Linkedin className={className} aria-hidden="true" />;
+    case "youtube":
+      return <Youtube className={className} aria-hidden="true" />;
+    case "instagram":
+      return <Instagram className={className} aria-hidden="true" />;
+    case "facebook":
+      return <Facebook className={className} aria-hidden="true" />;
+    case "whatsapp":
+      return <MessageCircle className={className} aria-hidden="true" />;
+    case "x":
+      return <Twitter className={className} aria-hidden="true" />;
+    default:
+      return null;
+  }
+}
