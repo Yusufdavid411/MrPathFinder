@@ -10,7 +10,7 @@ export function ContactForm() {
       <input type="hidden" name="_subject" value="New message from MrPathFinder website" />
       <input type="hidden" name="_captcha" value="false" />
       <input type="hidden" name="_template" value="table" />
-      <input type="hidden" name="_next" value="https://mrpathfinder.online/#contact" />
+      <input type="hidden" name="_next" value="https://mrpathfinder.online/" />
       <input type="text" name="_honey" className="hidden" tabIndex={-1} autoComplete="off" />
       <div className="grid gap-4 sm:grid-cols-2">
         <label className="grid gap-2 text-sm font-semibold text-ink">

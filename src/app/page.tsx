@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import {
   ArrowRight,
   CheckCircle2,
@@ -9,6 +8,7 @@ import {
 } from "lucide-react";
 import { ContactForm } from "@/components/ContactForm";
 import { ProjectCard } from "@/components/ProjectCard";
+import { ScrollLink } from "@/components/ScrollLink";
 import { SectionHeading } from "@/components/SectionHeading";
 import {
   drives,
@@ -54,19 +54,19 @@ export default function Home() {
             </p>
 
             <div className="mt-9 flex flex-col gap-3 sm:flex-row">
-              <Link
-                href="#projects"
+              <ScrollLink
+                targetId="projects"
                 className="inline-flex h-12 items-center justify-center gap-2 rounded-md bg-ink px-6 py-4 text-sm font-bold text-white transition hover:bg-aqua hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-aqua"
               >
                 Explore My Work
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
-              </Link>
-              <Link
-                href="#about"
+              </ScrollLink>
+              <ScrollLink
+                targetId="about"
                 className="inline-flex h-12 items-center justify-center rounded-md border border-slate-300 px-6 py-4 text-sm font-bold text-ink transition hover:border-aqua/60 hover:bg-slate-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-aqua"
               >
                 Know My Story
-              </Link>
+              </ScrollLink>
             </div>
 
             <div className="mt-10 grid grid-cols-2 gap-3 sm:flex sm:flex-wrap">
@@ -231,13 +231,13 @@ export default function Home() {
             <p className="mt-7 text-base leading-8 text-mist">
               This is not another generic digital skills talk. It is about the changing world, AI, technology, career disruption, communication, opportunity, personal responsibility and what life after school may actually require.
             </p>
-            <Link
-              href="#contact"
+            <ScrollLink
+              targetId="contact"
               className="mt-8 inline-flex items-center gap-2 rounded-md bg-ink px-6 py-4 text-sm font-bold text-white transition hover:bg-aqua hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-aqua"
             >
               Invite Me to Speak
               <MoveRight className="h-4 w-4" aria-hidden="true" />
-            </Link>
+            </ScrollLink>
           </div>
           <div className="grid gap-3">
             {speakingTopics.map((topic) => (

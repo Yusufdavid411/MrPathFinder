@@ -1,8 +1,8 @@
 "use client";
 
 import { Menu, X } from "lucide-react";
-import Link from "next/link";
 import { useEffect, useState } from "react";
+import { ScrollLink } from "@/components/ScrollLink";
 import { navigation } from "@/data/site";
 import { cx } from "@/lib/utils";
 
@@ -19,7 +19,7 @@ export function Header() {
   return (
     <header className="fixed inset-x-0 top-0 z-50 border-b border-slate-300 bg-white/90 backdrop-blur-xl">
       <nav className="mx-auto flex h-20 max-w-7xl items-center justify-between px-5 sm:px-6 lg:px-8" aria-label="Primary navigation">
-        <Link href="/#home" className="group flex items-center gap-3 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-aqua">
+        <ScrollLink targetId="home" className="group flex items-center gap-3 text-left focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-aqua">
           <span className="grid h-10 w-10 place-items-center rounded-md border border-slate-300 bg-ink text-sm font-black text-white shadow-glow">
             MP
           </span>
@@ -27,26 +27,26 @@ export function Header() {
             <span className="text-base font-bold tracking-wide text-ink">MrPathFinder</span>
             <span className="mt-1 text-[0.68rem] uppercase text-mist">David Yusuf</span>
           </span>
-        </Link>
+        </ScrollLink>
 
         <div className="hidden items-center gap-8 lg:flex">
           {navigation.map((item) => (
-            <Link
-              key={item.href}
-              href={item.href}
+            <ScrollLink
+              key={item.targetId}
+              targetId={item.targetId}
               className="text-sm font-medium text-mist transition hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-aqua"
             >
               {item.label}
-            </Link>
+            </ScrollLink>
           ))}
         </div>
 
-        <Link
-          href="#contact"
+        <ScrollLink
+          targetId="contact"
           className="hidden rounded-md bg-ink px-5 py-3 text-sm font-bold text-white transition hover:bg-aqua hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-aqua lg:inline-flex"
         >
           Work With Me
-        </Link>
+        </ScrollLink>
 
         <button
           type="button"
@@ -67,22 +67,22 @@ export function Header() {
       >
         <div className="mx-auto grid max-w-7xl gap-2">
           {navigation.map((item) => (
-            <Link
-              key={item.href}
-              href={item.href}
-              onClick={() => setOpen(false)}
+            <ScrollLink
+              key={item.targetId}
+              targetId={item.targetId}
+              onNavigate={() => setOpen(false)}
               className="rounded-md px-3 py-4 text-base font-semibold text-mist transition hover:bg-slate-50 hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-aqua"
             >
               {item.label}
-            </Link>
+            </ScrollLink>
           ))}
-          <Link
-            href="#contact"
-            onClick={() => setOpen(false)}
+          <ScrollLink
+            targetId="contact"
+            onNavigate={() => setOpen(false)}
             className="mt-3 rounded-md bg-ink px-4 py-4 text-center text-sm font-bold text-white transition hover:bg-aqua hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-aqua"
           >
             Work With Me
-          </Link>
+          </ScrollLink>
         </div>
       </div>
     </header>

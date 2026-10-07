@@ -1,4 +1,4 @@
-import Link from "next/link";
+import { ScrollLink } from "@/components/ScrollLink";
 import { navigation, socialLinks } from "@/data/site";
 import { SocialIcon } from "@/lib/icons";
 
@@ -15,9 +15,9 @@ export function Footer() {
         <div className="flex flex-col gap-6 lg:items-end">
           <div className="flex flex-wrap gap-x-5 gap-y-3">
             {navigation.map((item) => (
-              <Link key={item.href} href={item.href} className="text-sm text-mist transition hover:text-ink">
+              <ScrollLink key={item.targetId} targetId={item.targetId} className="text-sm text-mist transition hover:text-ink">
                 {item.label}
-              </Link>
+              </ScrollLink>
             ))}
           </div>
           {socialLinks.length > 0 ? (

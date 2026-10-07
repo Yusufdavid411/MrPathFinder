@@ -1,3 +1,4 @@
+import { ExternalLink } from "lucide-react";
 import { projects } from "@/data/site";
 
 type Project = (typeof projects)[number];
@@ -28,7 +29,20 @@ export function ProjectCard({ project, featured = false }: { project: Project; f
         ))}
       </div>
 
-      <p className="mt-8 text-xs font-bold uppercase text-mist">{project.status}</p>
+      <div className="mt-8 flex flex-wrap items-center justify-between gap-4">
+        <p className="text-xs font-bold uppercase text-mist">{project.status}</p>
+        {"websiteUrl" in project && project.websiteUrl ? (
+          <a
+            href={project.websiteUrl}
+            target="_blank"
+            rel="noreferrer"
+            className="inline-flex items-center gap-2 rounded-md bg-ink px-4 py-2.5 text-sm font-bold text-white transition hover:bg-aqua focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-aqua"
+          >
+            Visit Website
+            <ExternalLink className="h-4 w-4" aria-hidden="true" />
+          </a>
+        ) : null}
+      </div>
     </article>
   );
 }

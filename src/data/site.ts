@@ -14,11 +14,11 @@ import {
 export const siteUrl = "https://mrpathfinder.online";
 
 export const navigation = [
-  { label: "Home", href: "#home" },
-  { label: "About", href: "#about" },
-  { label: "Projects", href: "#projects" },
-  { label: "Speaking", href: "#speaking" },
-  { label: "Contact", href: "#contact" }
+  { label: "Home", targetId: "home" },
+  { label: "About", targetId: "about" },
+  { label: "Projects", targetId: "projects" },
+  { label: "Speaking", targetId: "speaking" },
+  { label: "Contact", targetId: "contact" }
 ];
 
 export const socialLinks: Array<{
@@ -78,7 +78,8 @@ export const projects = [
       "A full-stack school management system and digital platform for Unique College of Health Science and Technology.",
     details:
       "Designed as an institutional platform with authentication, role-based administration, student records and scalable school operations in mind.",
-    technologies: ["React", "Node.js", "Express", "PostgreSQL", "Prisma", "JWT", "RBAC"]
+    technologies: ["React", "Node.js", "Express", "PostgreSQL", "Prisma", "JWT", "RBAC"],
+    websiteUrl: "https://unicohstech.org/"
   },
   {
     slug: "startrack",
