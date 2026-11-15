@@ -7,13 +7,13 @@ export function SocialIcon({ icon }: { icon: string }) {
     case "github":
       return <Github className={className} aria-hidden="true" />;
     case "linkedin":
-      return <Linkedin className={className} aria-hidden="true" />;
+      return <Linkedin className={`${className} text-[#0a66c2]`} aria-hidden="true" />;
     case "youtube":
-      return <Youtube className={className} aria-hidden="true" />;
+      return <Youtube className={`${className} text-[#c80000]`} aria-hidden="true" />;
     case "instagram":
-      return <Instagram className={className} aria-hidden="true" />;
+      return <Instagram className={`${className} text-[#c13584]`} aria-hidden="true" />;
     case "facebook":
-      return <Facebook className={className} aria-hidden="true" />;
+      return <Facebook className={`${className} text-[#0866ff]`} aria-hidden="true" />;
     case "whatsapp":
       return <MessageCircle className={className} aria-hidden="true" />;
     case "x":

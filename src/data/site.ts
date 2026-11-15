@@ -26,7 +26,12 @@ export const socialLinks: Array<{
   label: string;
   href: string;
   icon: "github" | "linkedin" | "youtube" | "instagram" | "x" | "facebook" | "whatsapp";
-}> = [];
+}> = [
+  { label: "YouTube", href: "https://www.youtube.com/@mrpathfinder0", icon: "youtube" },
+  { label: "Facebook", href: "https://www.facebook.com/profile.php?id=61591806241963", icon: "facebook" },
+  { label: "Instagram", href: "https://www.instagram.com/mr_davidyusuf", icon: "instagram" },
+  { label: "LinkedIn", href: "https://www.linkedin.com/in/david-yusuf-b537623a4", icon: "linkedin" }
+];
 
 export const pillars = [
   {

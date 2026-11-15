@@ -13,6 +13,11 @@ export function ScrollLink({ children, className, onNavigate, targetId }: Scroll
   function scrollToSection() {
     onNavigate?.();
 
+    if (window.location.pathname !== "/") {
+      window.location.assign(targetId === "home" ? "/" : `/#${targetId}`);
+      return;
+    }
+
     if (targetId === "home") {
       window.scrollTo({ top: 0, behavior: "smooth" });
       return;

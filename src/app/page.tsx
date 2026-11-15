@@ -10,6 +10,7 @@ import {
   MoveRight
 } from "lucide-react";
 import { ContactForm } from "@/components/ContactForm";
+import { ProgramAnnouncement, ProgramsList } from "@/components/ProgramsList";
 import { ProjectCard } from "@/components/ProjectCard";
 import { ScrollLink } from "@/components/ScrollLink";
 import { SectionHeading } from "@/components/SectionHeading";
@@ -35,6 +36,8 @@ export default function Home() {
   return (
     <main id="home">
       <div className="noise" aria-hidden="true" />
+
+      <ProgramAnnouncement />
 
       <section className="relative isolate overflow-hidden pb-24 pt-32 sm:pt-36 lg:min-h-screen lg:pb-28 lg:pt-40">
         <Image
@@ -124,6 +127,7 @@ export default function Home() {
         </div>
       </section>
 
+      <ProgramsList />
       <section className="py-20">
         <div className="section-shell">
           <div className="grid gap-10 border-y border-slate-300 py-14 lg:grid-cols-[0.85fr_1.15fr] lg:items-center">

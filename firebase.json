@@ -1,0 +1,13 @@
+{
+  "firestore": {
+    "rules": "firestore.rules"
+  },
+  "auth": {
+    "providers": {
+      "googleSignIn": {
+        "oAuthBrandDisplayName": "MrPathFinder",
+        "supportEmail": "yusufdavid411@gmail.com"
+      }
+    }
+  }
+}

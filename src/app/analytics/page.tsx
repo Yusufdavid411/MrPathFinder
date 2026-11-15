@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { AlertCircle, BarChart3, CalendarDays, Eye, TrendingUp, Users } from "lucide-react";
 import { getAnalyticsSummary } from "@/lib/analytics";
+import { redirect } from "next/navigation";
 
 export const dynamic = "force-dynamic";
 export const revalidate = 0;
@@ -18,6 +19,7 @@ function formatNumber(value: number) {
 }
 
 export default async function AnalyticsPage() {
+  redirect("/admin");
   const summary = await getAnalyticsSummary();
   const totals = [summary.totals.today, summary.totals.week, summary.totals.month, summary.totals.year];
   const maxDailyViews = Math.max(1, ...summary.daily.map((item) => item.views));
