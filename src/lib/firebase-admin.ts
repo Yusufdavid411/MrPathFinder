@@ -17,7 +17,7 @@ export async function verifyAdminRequest(request: Request) {
   try {
     getAdminFirestore();
     const decoded = await getAuth().verifyIdToken(header.slice(7), true);
-    return decoded.email_verified === true && decoded.email?.toLowerCase() === "yusufdavid411@gmail.com";
+    return decoded.email_verified === true && decoded.email?.toLowerCase() === "yusufdavid411@gmail.com" && decoded.firebase.sign_in_provider === "password";
   } catch {
     return false;
   }
